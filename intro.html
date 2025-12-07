@@ -1,63 +1,93 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>Module 1: Lights</title>
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Neuton" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Module 2: Introduction to Web Design - Learn what makes a good website">
+    <title>Module 2: Lights, Camera, Code! | Modern Web Design Course</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
-    <div class="topnav">
-        <div class="topnavcontent">
-            <a href="./index.html" class="logo">Web Design 1</a>
-            <a href="./intro.html">1 Research</a>
-            <a href="./intro.html" class = "lessonpagebtn">2 Lights</a>
-            <a href="./intro.html">3 Camera</a>
-            <a href="./intro.html">4 Action </a>
-            <a href="./intro.html">5 Creating the Masterpiece</a>
-        </div>
-
-    </div>
-
-    <div id="lessonArea">
-        <div class="container">
-            <div id="lessonname">
-                <h3>What Makes A Good Web Site?</h3>
-                <h5>Lesson 2.04</h5>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-content">
+                <a href="./index.html" class="logo" aria-label="Modern Web Design Course Home">
+                    <span class="logo-text">Modern Web Design</span>
+                </a>
+                <div class="nav-links">
+                    <a href="./index.html" aria-label="Module 1: Research">01</a>
+                    <a href="./intro.html" class="nav-current" aria-label="Module 2: Lights, Camera, Code!" aria-current="page">02</a>
+                    <span aria-label="Module 3: Interactive Elements (Coming Soon)">03</span>
+                    <span aria-label="Module 4: Responsive Design (Coming Soon)">04</span>
+                    <span aria-label="Module 5: Final Project (Coming Soon)">05</span>
+                </div>
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
             </div>
+        </nav>
+    </header>
 
-        </div>
-        <div class="center">
-            <a href="./intro.html" class="button homepagebtn">Intro</a>
-            <a href="./lesson.html" class="inversebutton inversebtn">Lesson</a>
-            <a href="./final.html" class="inversebutton inversebtn">Final</a>
-        </div>
-    </div>
+    <main id="main-content">
+        <section class="lesson-header" aria-labelledby="lesson-title">
+            <div class="container">
+                <div class="lesson-meta">
+                    <span class="lesson-number">Module 02</span>
+                    <h1 id="lesson-title">What Makes A Good Website?</h1>
+                    <p class="lesson-subtitle">Understanding the fundamentals of effective web design</p>
+                </div>
+                
+                <nav class="lesson-nav" aria-label="Lesson navigation">
+                    <a href="./intro.html" class="lesson-nav-item lesson-nav-item--current" aria-current="page">
+                        <span class="lesson-nav-label">Introduction</span>
+                    </a>
+                    <a href="./lesson.html" class="lesson-nav-item">
+                        <span class="lesson-nav-label">Lesson</span>
+                    </a>
+                    <a href="./final.html" class="lesson-nav-item">
+                        <span class="lesson-nav-label">Summary</span>
+                    </a>
+                </nav>
+            </div>
+        </section>
 
-    <div id="introduction">
+        <section class="lesson-content" aria-labelledby="content-title">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="content-text">
+                        <h2 id="content-title" class="visually-hidden">Lesson Introduction</h2>
+                        <p class="lead">So, you are going to tackle the job of designing a website... Technical skills alone will not automatically transform you into a good designer. First, you need some basic knowledge about what makes good design and what falls into the category of bad design.</p>
+                        
+                        <p>What makes good web design? Is it just the overall look of the page or should you also consider the navigation, content, graphics, and links? Maybe the purpose of the page should be considered; after all, should a company page have links to their employees' personal websites?</p>
+                        
+                        <p>In this lesson, you will explore the answers to these questions as you study the concepts of good web design.</p>
 
+                        <a href="./lesson.html" class="cta-button" aria-describedby="cta-desc">
+                            <span>Begin Lesson</span>
+                            <span id="cta-desc" class="visually-hidden">Start learning about web design principles</span>
+                        </a>
+                    </div>
+                    
+                    <div class="content-visual">
+                        <img src="Images/websitedesign.png" alt="Illustration showing various web design elements including layout, typography, and user interface components" class="lesson-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
         <div class="container">
-            <img src="images//websitedesign.png" alt="Javscript CSS HTML">
-
-            <p>So, you are going to tackle the job of designing a web site... Technical skills alone will not automatically transform you into a good designer. First, you need some basic knowledge about what makes good design and what falls into the category of bad design.</p>
-            <p>
-                What makes good web design? Is it just the overall look of the page or should you also consider the navigation, content, graphics, and links? Maybe the purpose of the page should be considered; after all, should a company page have links to their employees' personal web sites?</p>
-            <p>In this lesson, you will explore the answers to these questions as you study the concepts of good web design.</p>
-
-            <a href="./lesson.html" class="button homepagebtn">Begin Lesson</a>
-
+            <p>&copy; 2024 Modern Web Design Course. Built with modern web standards.</p>
         </div>
+    </footer>
 
-    </div>
-    <div id="lessoncontent"></div>
-
-    <p id="footer"> Teenspace Copyright 2017 ©</p>
-
+    <script src="script.js"></script>
 </body>
 
 </html>
