@@ -1,44 +1,90 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-    <title>Workplace Skills at Teenspace</title>
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <link href="style.css" rel="stylesheet" type="text/css" />
-    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Neuton" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern Web Design Course - Learn HTML, CSS, and JavaScript fundamentals">
+    <title>Modern Web Design Course | Learn Web Development</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
 </head>
 
 <body>
-
-    <div class="topnav">
-        <div class="topnavcontent">
-            <a href="./index.html" class="logo">Web Design 1</a>
-        </div>
-    </div>
-    <div name="Welcome">
-        <div class="section">
-            <h2>Welcome To Web Design 1</h2>
-            <img src="images/html-cs-js.png" alt="Javscript CSS HTML">
-        </div>
-    </div>
-
-    <div id="content">
-        <div id="welcome">
-            <div id="modules">
-                <btn class="button homepagebtn">1 Research</btn>
-                <a href="./intro.html" class="button homepagebtn">2 Lights</a>
-                <btn href="./index.html" class="button homepagebtn">3 Camera</btn>
-                <btn class="button homepagebtn">4 Action </btn>
-                <btn class="button homepagebtn">5 Creating the Masterpiece</btn>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-content">
+                <a href="./index.html" class="logo" aria-label="Modern Web Design Course Home">
+                    <span class="logo-text">Modern Web Design</span>
+                </a>
+                <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
             </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Master Modern Web Development</h1>
+                <p class="hero-subtitle">Learn HTML5, CSS3, and JavaScript through hands-on projects and real-world examples</p>
+                <img src="Images/html-cs-js.png" alt="HTML, CSS, and JavaScript logos representing the core web technologies" class="hero-image">
+            </div>
+        </section>
+
+        <section class="course-modules" aria-labelledby="modules-title">
+            <div class="container">
+                <h2 id="modules-title">Course Modules</h2>
+                <div class="modules-grid">
+                    <button class="module-card" disabled aria-describedby="module-1-desc">
+                        <span class="module-number">01</span>
+                        <h3>Research & Planning</h3>
+                        <p id="module-1-desc">Learn to research and plan your web projects effectively</p>
+                        <span class="module-status">Coming Soon</span>
+                    </button>
+                    
+                    <a href="./intro.html" class="module-card module-card--available" aria-describedby="module-2-desc">
+                        <span class="module-number">02</span>
+                        <h3>Lights, Camera, Code!</h3>
+                        <p id="module-2-desc">Introduction to HTML structure and CSS styling</p>
+                        <span class="module-status">Available</span>
+                    </a>
+                    
+                    <button class="module-card" disabled aria-describedby="module-3-desc">
+                        <span class="module-number">03</span>
+                        <h3>Interactive Elements</h3>
+                        <p id="module-3-desc">Adding interactivity with JavaScript</p>
+                        <span class="module-status">Coming Soon</span>
+                    </button>
+                    
+                    <button class="module-card" disabled aria-describedby="module-4-desc">
+                        <span class="module-number">04</span>
+                        <h3>Responsive Design</h3>
+                        <p id="module-4-desc">Creating layouts that work on all devices</p>
+                        <span class="module-status">Coming Soon</span>
+                    </button>
+                    
+                    <button class="module-card" disabled aria-describedby="module-5-desc">
+                        <span class="module-number">05</span>
+                        <h3>Final Project</h3>
+                        <p id="module-5-desc">Build your own complete website</p>
+                        <span class="module-status">Coming Soon</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Modern Web Design Course. Built with modern web standards.</p>
         </div>
+    </footer>
 
-
-    </div>
-    <p id="footer"> Teenspace Copyright 2017 ©</p>
+    <script src="script.js"></script>
 </body>
 
 </html>
